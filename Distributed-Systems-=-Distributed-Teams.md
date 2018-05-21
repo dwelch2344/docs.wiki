@@ -1,3 +1,5 @@
+_Distributed Systems require Horizontally Scalable Team Structures_
+
 # TL;DR
 
 Traditional Enterprise software practices hamper both velocity and innovation due to bureaucracy and process-oriented burdens, often missing the sought after goal of stability and efficient reuse. Modern engineering has evolved to facilitate fast paced development with high quality standards. Our organization is in a position to capitalize on these modern practices, but it requires commitment to evolve throughout the entire organization –including upper level management. 
