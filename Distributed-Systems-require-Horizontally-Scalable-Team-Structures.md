@@ -22,7 +22,35 @@ Rather than engineering to the lower common denominator by forcing dogmatic stan
 
 All of this sounds great conceptually, but the real question is _how_ do we action this transformation? How do we evolve our current personnel, technology investment, and organizational structure? Some might feel this is a daunting task – one that only the Bay-area players can afford. Luckily for us, we've already solved the most difficult challenge of laying the technological foundations; the rest is just "leaning-in" and accepting our fate. 
 
+The execution of this comes down to identifying solutions at 3 levels:
 
+1. Architecture & Components – Identify our domains and breakdown any silos
+2. Policies & Specifications – Determine the "layers" at which the scope and scale of standardization should be applied 
+3. Execution Strategies – Implement both the organization-specific deliverables and the industry best practices for each team & domain's unique requirements
+
+## Actionable Items
+
+* Specify the core requirements of engineering
+  * Identify metrics: High-Availability, Quality, Resiliency, etc.
+  * Document constraints: regional restrictions, regulatory challenges, etc.
+
+* Define a high level `logical` and `physical` blueprint of the organization
+  * Verify the major components are represented
+  * Identify the natural boundaries that break down domains and teams
+  * Provide a cohesive view of the product and team topology, allowing us to identify the *touch points* where standardization and integration make sense  
+
+* Empower our teams to produce results
+  * Create guidelines across the organization as needed, drawing from the experience of other modern organizations
+  * Define policies across the organization sparingly, and only from a conceptual standpoint at those natural boundaries previously identified
+  * Review and replace any organizational constructs that unduly hamper
+
+* Allow teams to execute 
+  * Require teams to *lean in* to our new methodology. Make high velocity and reliable services every teams major priority, starting with an example team that can show the way. 
+  * Define practices that allow us to measure productivity, efficacy, & risk from the onset of a project. This helps prevent slippage in any of those categories as projects grow and team members rotate in and out.  
+
+
+
+ 
 
 
   
