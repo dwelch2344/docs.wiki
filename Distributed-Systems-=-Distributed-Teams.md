@@ -1,4 +1,4 @@
-_Distributed Systems require Horizontally Scalable Team Structures_
+_Sustainable Distributed Systems require Horizontally Scalable Team Structures_
 
 # TL;DR
 
