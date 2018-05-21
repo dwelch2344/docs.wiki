@@ -41,6 +41,11 @@ The execution of this comes down to identifying solutions at 3 levels:
   * Identify the natural boundaries that break down domains and teams
   * Provide a cohesive view of the product and team topology, allowing us to identify the *touch points* where standardization and integration make sense  
 
+* Identify best practices and guidelines to follow
+  * Avoid One-Size-Fits-All (OSFA) Engineering Practices
+  * Define in terms of _interfaces_, allowing teams to provide their own _concrete_ implementations
+  * Designate _champions_ to the various levels who can be the designated resource for questions of a certain discipline
+
 * Empower our teams to produce results
   * Create guidelines across the organization as needed, drawing from the experience of other modern organizations
   * Define policies across the organization sparingly, and only from a conceptual standpoint at those natural boundaries previously identified
