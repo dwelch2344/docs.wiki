@@ -64,6 +64,7 @@ The execution of this comes down to identifying solutions at 3 levels:
 
 TODO: Identify the anti-pattern of top-down engineering culture. Abolish the silos of Architects, Ops, SET; replace with smaller cross-functional teams of experts. Include team image...
  
+TODO: include a [SRE](https://en.wikipedia.org/wiki/Site_Reliability_Engineering#DevOps_vs_SRE) role, responsible for working with ops/devops but ingrained and beholden to the team w/ ~50% time being product dev. 
 
 ### API Design 
 
@@ -91,6 +92,8 @@ TODO: Contrast _The Kreps Mandate_ (vs the Bezos Mandate)
 ### Deployment: Continuous, Safe and Responsive
 
 TODO: Identify roadmap to adopting continuous development and deployment in existing projects. Contrast with organizations's previous issues with creating highly available software & show how we can approach the problem differently so as to proceed safely. 
+
+TODO: Guidance around defining SLA, Risk Tolerance, Recovery Standards, etc
 
 
 
