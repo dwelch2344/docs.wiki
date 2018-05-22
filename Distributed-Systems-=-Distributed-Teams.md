@@ -57,7 +57,40 @@ The execution of this comes down to identifying solutions at 3 levels:
 
 
 
+# Policies & Practices 
+
+
+### Team Structure
+
+TODO: Identify the anti-pattern of top-down engineering culture. Abolish the silos of Architects, Ops, SET; replace with smaller cross-functional teams of experts. Include team image...
  
 
+### API Design 
 
-  
+Contrary to popular belief, embracing the Bezos approach does not mean that all teams publish uniform APIs and resources. In fact, one can witness this working across Amazon's own services: each team, API and product has it's own unique flavor of doing things (or worse, several). While it can be somewhat cumbersome to a new consumer for an API, this byproduct of the "everything communicates via a externally publishable HTTP interface" actually shows an important facet that growing organizations often tend to miss: teams need to be able to grow at their own natural pace, based on the unique domains and challenges they face. 
+
+As such, API design conventions should specifically *not* be defined at a macro / organizational level. There is no OSFA approach that will properly cover all use cases, nor is there one model of approaching API design (be it Rest, SOA, etc) that fully encompasses all the nuances that come with the evolution of software. Instead, we should strive to produce API guidelines and best practices, and funnel access to the _published_ (aka externally consumable) API contracts at designated interfaces. 
+
+Over the years, our organization has seen [many](http://google.com) [different](http://google.com) [specifications](javascript:alert('Made you look')), none of which have stuck as "the one true way of designing APIs". It simply does not make sense to. Instead, our organization should adopt and publish guidelines that reflect other modern engineering practices we follow, and empower our teams to produce and consume these from each other.  
+
+
+TODO: include links to Netflix, Mashape, etc. 
+
+
+### Documentation
+
+TODO: Identify documentation best practices, as well as where in our architecture they should be provided for consumers
+
+
+### Messaging Publishing & Consuming 
+
+TODO: discuss messaging via streams (aka Kafka) and the challenges + solutions
+
+
+
+### Deployment: Continuous, Safe and Responsive
+
+TODO: Identify roadmap to adopting continuous development and deployment in existing projects. Contrast with organizations's previous issues with creating highly available software & show how we can approach the problem differently so as to proceed safely. 
+
+
+
