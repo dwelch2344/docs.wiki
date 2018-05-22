@@ -82,11 +82,11 @@ TODO: include links to Netflix, Mashape, etc.
 TODO: Identify documentation best practices, as well as where in our architecture they should be provided for consumers
 
 
-### Messaging Publishing & Consuming 
+### Messaging: Publishing domain data & Consuming secondary data
 
 TODO: discuss messaging via streams (aka Kafka) and the challenges + solutions
 
-
+TODO: Contrast _The Kreps Mandate_ (vs the Bezos Mandate)
 
 ### Deployment: Continuous, Safe and Responsive
 
